@@ -1,0 +1,17 @@
+{
+  "dataset": "KITTI",
+  "task": "tracking",
+  "weather": "sunny",
+  "sequence": 0,
+  "bg_index": 1,
+  "vehicles": [
+    {
+      "obj_index": 1,
+      "obj_name": "Car_1",
+      "location": [12.0, 0.0, -1.07],
+      "rotation": 0.0,
+      "scale": 0.8
+    }
+  ],
+  "nums_vehicles": 1
+}
