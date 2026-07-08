@@ -1,10 +1,6 @@
 # Drivence
 
-This repository provides the code for the paper:
-
-**Drivence: Realistic Driving Sequence Synthesis for Testing Multi-Sensor Fusion Perception Systems**
-
-[[Website]](https://sites.google.com/view/drivence)
+This repository provides the code for the paper: **Drivence: Realistic Driving Sequence Synthesis for Testing Multi-Sensor Fusion Perception Systems** [[Website]](https://sites.google.com/view/drivence)
 
 [//]: # (![]&#40;https://github.com/853108389/drivence_test/blob/main/src/0_110_pic_labels_gen_virmot.gif&#41;  )
 
@@ -15,13 +11,15 @@ This repository provides the code for the paper:
   <img src="https://github.com/MSFTest/Drivence/blob/main/src/0_110_pc_labels_gen_virmot.gif" alt="GIF 2" width="48%">
 </div>
 
-<br>
+## News
+**2026-07-08**: 🚀 We have published [OpenFusion](https://github.com/MSFTest/OpenFusion), a dedicated, operatorized multimodal fusion library that provides comprehensive support and pre-trained weights for multiple mainstream fusion perception models (e.g., **BEVFusion**, **CLOCs**, **HMFI**, and **LoGoNet**). Check it out! ⭐
+
+
+## Drivence
+
+![](https://github.com/MSFTest/Drivence/blob/main/src/workflow.png)
 
 Drivence is a realistic driving sequence synthesis tool designed for testing multi-sensor fusion (MSF) perception systems. It can generate realistic driving sequences under various scenarios and evaluate the robustness of MSF perception systems in different traffic conditions. The framework consists of the following components:
-
-![](https://github.com/853108389/drivence_test/blob/main/src/workflow.png)
-
-<br>
 
 #### **Occupancy Grid Mapping**  
 Drivence introduces an occupancy grid mapping module that generates an occupancy grid map from input point cloud data of the driving sequence.
